@@ -1,5 +1,10 @@
 # Santa's Workshop Credit Bureau (Java)
 
+Kata réalisé le 14/12/2026
+
+[https://github.com/advent-of-craft/2026/blob/main/challenges/day12/README.md](https://github.com/advent-of-craft/2026/blob/main/challenges/day12/README.md)
+
+
 **Requires / Nécessite:** JDK 21+, Maven 3.9+
 
 ```shell
